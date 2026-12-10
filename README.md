@@ -49,9 +49,4 @@ Open `http://127.0.0.1:8000/docs` to explore the API.
 6. After deployment, the site URL should be:
    `https://milan-maker-ui.github.io/Milan-Portfolio/`
 
-## Before publishing
 
-- Review `resume/Milan_Arote_Resume.pdf` and replace it whenever you update your resume.
-- Confirm each project repository is public and replace the two GitHub repository-list links with direct repository URLs when available.
-- Add project screenshots to `assets/projects/` if you want image previews.
-- Review all contact details and project descriptions before making the repository public.
