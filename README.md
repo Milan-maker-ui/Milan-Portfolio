@@ -39,14 +39,6 @@ uvicorn app:app --reload
 
 Open `http://127.0.0.1:8000/docs` to explore the API.
 
-## Publish with GitHub Pages
 
-1. Create a public repository named `Milan-Portfolio` under `Milan-maker-ui`.
-2. Upload the contents of this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. After deployment, the site URL should be:
-   `https://milan-maker-ui.github.io/Milan-Portfolio/`
 
 
