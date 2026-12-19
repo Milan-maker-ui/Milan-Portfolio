@@ -43,3 +43,7 @@ function updateThemeButton() {
   themeToggle.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
   themeToggle.title = isLight ? "Switch to dark theme" : "Switch to light theme";
 }
+ "☼";
+  themeToggle.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+  themeToggle.title = isLight ? "Switch to dark theme" : "Switch to light theme";
+}
